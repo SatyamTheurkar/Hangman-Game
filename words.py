@@ -1,0 +1,1 @@
+fruits = [ "Apple", "Banana", "Grape", "Orange", "Mango", "Kiwi", "Papaya", "Pineapple", "Watermelon", "Strawberry", "Lemon", "Apricot", "Cherry", "Avocado", "Peach", "Pomegranate", "Fig", "Grapefruit", "Plum", "Pear" ]
